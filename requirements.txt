@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+celery[redis]
+redis
+sqlalchemy
+psycopg2-binary
+prometheus-fastapi-instrumentator
+pytest
+httpx
