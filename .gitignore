@@ -24,3 +24,8 @@ crash.log
 # Operating System
 .DS_Store
 Thumbs.db
+# Local backups
+*.bkp
+
+# Local Kubernetes CLI binary
+/kubectl
