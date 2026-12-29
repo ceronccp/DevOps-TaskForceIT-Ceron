@@ -61,5 +61,5 @@ jobs:
           context: .
           push: true
           tags: |
-            ceronccp/devops-taskforceit-ceron:1.0
+            ceronccp/devops-taskforceit-ceron:sha-${{ github.sha }}
             ceronccp/devops-taskforceit-ceron:latest
