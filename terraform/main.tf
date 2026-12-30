@@ -1,7 +1,7 @@
 resource "kubernetes_config_map_v1" "terraform_demo" {
   metadata {
     name      = "taskforceit-terraform-demo"
-    namespace = "taskforceit"
+    namespace = var.namespace
 
     labels = {
       app        = "taskforceit"
@@ -11,8 +11,8 @@ resource "kubernetes_config_map_v1" "terraform_demo" {
   }
 
   data = {
-    project     = "DevOps-TaskForceIT-Ceron"
-    environment = "development"
+    project     = var.project_name
+    environment = var.environment
     managed_by  = "Terraform"
   }
 }
